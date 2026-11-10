@@ -3,7 +3,7 @@ package com.urbantech.smartcity360.decorator.pattern;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Mutable message travelling through the stream pipeline, with an audit trace of each layer. */
+//// Mutable message travelling through the stream pipeline, with an audit trace of each layer.
 public class StreamPacket {
     private String payload;
     private final List<String> trace = new ArrayList<>();

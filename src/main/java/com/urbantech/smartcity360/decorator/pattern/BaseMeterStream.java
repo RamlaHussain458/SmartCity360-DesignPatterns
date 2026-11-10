@@ -2,7 +2,7 @@ package com.urbantech.smartcity360.decorator.pattern;
 
 import java.nio.charset.StandardCharsets;
 
-/** Concrete component: the plain, unprotected energy meter stream. */
+//// Concrete component: the plain, unprotected energy meter stream
 public class BaseMeterStream implements DataStream {
 
     @Override

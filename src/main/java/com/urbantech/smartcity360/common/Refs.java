@@ -1,6 +1,6 @@
 package com.urbantech.smartcity360.common;
 
-/** Converts between database ids and the readable references used in the API (for example "C-12"). */
+/// Converts between database ids and the readable references used in the API (for example "C-12")
 public final class Refs {
 
     private Refs() {
@@ -15,7 +15,7 @@ public final class Refs {
             try {
                 return Long.parseLong(ref.substring(prefix.length() + 1));
             } catch (NumberFormatException ignored) {
-                // fall through to not found
+                throw new NotFoundException("Not found: " + ref);
             }
         }
         throw new NotFoundException("Not found: " + ref);
