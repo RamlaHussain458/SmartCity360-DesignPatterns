@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | SmartCity360</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="login">
+  <main class="login-card">
+    <div class="brand-mark dark" aria-hidden="true">360</div>
+    <h1>SmartCity360</h1>
+    <p class="muted">Sign in to city operations</p>
+    <form method="post" action="/login">
+      <div id="loginError" class="alert bad" hidden>That username or password is not correct.</div>
+      <label>Username<input name="username" autocomplete="username" required autofocus></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+      <button type="submit" style="width:100%">Sign in</button>
+    </form>
+    <details class="demo">
+      <summary class="small">Starter accounts (first run)</summary>
+      <table>
+        <tr><td><code>staff</code></td><td class="muted small">Local Staff: view and submit</td></tr>
+        <tr><td><code>supervisor</code></td><td class="muted small">Also shut down and restore power</td></tr>
+        <tr><td><code>manager</code></td><td class="muted small">Everything, including rules and escalation path</td></tr>
+      </table>
+      <p class="muted small" style="margin-top:8px">Password for all three: <code>Demo@360</code></p>
+    </details>
+  </main>
+  <script>
+    if (new URLSearchParams(location.search).has('error')) document.getElementById('loginError').hidden = false;
+  </script>
+</body>
+</html>
